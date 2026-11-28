@@ -30,7 +30,7 @@ object BatteryRenderer {
 
         val pad = minSide * 0.07f
         val gap = pad * 0.5f
-        val slots = max(items.size, 4)
+        val slots = if (items.size == 1) 1 else max(items.size, 4)
         val rowH = (h - 2 * pad - gap * (slots - 1)) / slots
         val totalH = items.size * rowH + (items.size - 1) * gap
         var y = (h - totalH) / 2f
@@ -45,14 +45,16 @@ object BatteryRenderer {
     private fun drawRow(c: Canvas, item: BatteryItem, l: Float, t: Float, r: Float, b: Float) {
         val p = Paint(Paint.ANTI_ALIAS_FLAG)
         val rowH = b - t
-        val radius = rowH / 2f
         val track = RectF(l, t, r, b)
+        // Cuando la fila es muy alta (un solo dispositivo) se vuelve un cuadro redondeado
+        val radius = min(rowH / 2f, track.width() * 0.16f)
+        val unit = min(rowH, track.width() * 0.3f)
 
         p.color = TRACK
         c.drawRoundRect(track, radius, radius, p)
 
         val fillColor = if (item.level <= 20) RED else GREEN
-        val fillW = rowH + (track.width() - rowH) * item.level / 100f
+        val fillW = 2 * radius + (track.width() - 2 * radius) * item.level / 100f
         val clip = Path().apply { addRoundRect(track, radius, radius, Path.Direction.CW) }
         c.save()
         c.clipPath(clip)
@@ -60,17 +62,17 @@ object BatteryRenderer {
         c.drawRect(l, t, l + fillW, b, p)
         c.restore()
 
-        drawIcon(c, item.type, l + rowH * 0.6f, (t + b) / 2f, rowH * 0.62f, fillColor)
+        drawIcon(c, item.type, l + unit * 0.6f, (t + b) / 2f, unit * 0.62f, fillColor)
 
         // Texto del porcentaje
         val text = "${item.level}%"
         val tp = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.WHITE
-            textSize = rowH * 0.46f
+            textSize = unit * 0.46f
             typeface = Typeface.create("sans-serif-medium", Typeface.BOLD)
             textAlign = Paint.Align.RIGHT
         }
-        val textRight = r - rowH * 0.38f
+        val textRight = r - unit * 0.38f
         val baseline = (t + b) / 2f - (tp.descent() + tp.ascent()) / 2f
         c.drawText(text, textRight, baseline, tp)
 
@@ -78,7 +80,7 @@ object BatteryRenderer {
             val textW = tp.measureText(text)
             val boltH = tp.textSize * 0.95f
             val boltW = boltH * 0.6f
-            val bx = textRight - textW - boltW - rowH * 0.05f
+            val bx = textRight - textW - boltW - unit * 0.05f
             val by = (t + b) / 2f - boltH / 2f
             drawBolt(c, bx, by, boltW, boltH)
         }
