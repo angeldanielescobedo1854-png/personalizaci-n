@@ -11,8 +11,8 @@ android {
         applicationId = "com.angel.personalizacion"
         minSdk = 26
         targetSdk = 34
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.2"
     }
 
     // Misma firma en celular y reloj (necesario para que se comuniquen)
@@ -46,4 +46,5 @@ android {
 
 dependencies {
     implementation("com.google.android.gms:play-services-wearable:18.2.0")
+    implementation("androidx.work:work-runtime:2.9.1")
 }
