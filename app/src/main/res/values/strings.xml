@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Personalización</string>
+    <string name="widget_name">Estado de batería (lista)</string>
+    <string name="widget_description">Batería del celular y de tus dispositivos Bluetooth</string>
+</resources>
