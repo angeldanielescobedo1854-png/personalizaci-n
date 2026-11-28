@@ -1,0 +1,274 @@
+Downloading https://services.gradle.org/distributions/gradle-8.7-bin.zip
+............10%.............20%.............30%.............40%............50%.............60%.............70%.............80%.............90%............100%
+
+Welcome to Gradle 8.7!
+
+Here are the highlights of this release:
+ - Compiling and testing with Java 22
+ - Cacheable Groovy script compilation
+ - New methods in lazy collection properties
+
+For more details see https://docs.gradle.org/8.7/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :core:data:preBuild UP-TO-DATE
+> Task :core:ui:preBuild UP-TO-DATE
+> Task :core:data:preDebugBuild UP-TO-DATE
+> Task :core:ui:preDebugBuild UP-TO-DATE
+> Task :core:model:preBuild UP-TO-DATE
+> Task :core:model:preDebugBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:drawer:preBuild UP-TO-DATE
+> Task :feature:drawer:preDebugBuild UP-TO-DATE
+> Task :feature:drawer:writeDebugAarMetadata
+> Task :feature:home:preBuild UP-TO-DATE
+> Task :feature:home:preDebugBuild UP-TO-DATE
+> Task :core:ui:writeDebugAarMetadata
+> Task :feature:settings:preBuild UP-TO-DATE
+> Task :feature:settings:preDebugBuild UP-TO-DATE
+> Task :core:model:writeDebugAarMetadata
+> Task :feature:widgets:preBuild UP-TO-DATE
+> Task :core:data:writeDebugAarMetadata
+> Task :feature:widgets:preDebugBuild UP-TO-DATE
+> Task :feature:settings:writeDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :feature:widgets:writeDebugAarMetadata
+> Task :feature:home:writeDebugAarMetadata
+> Task :core:ui:generateDebugResValues FROM-CACHE
+> Task :core:model:generateDebugResValues FROM-CACHE
+> Task :core:data:generateDebugResValues FROM-CACHE
+> Task :core:model:generateDebugResources
+> Task :core:ui:generateDebugResources
+> Task :core:data:generateDebugResources
+> Task :core:data:packageDebugResources
+> Task :core:model:packageDebugResources
+> Task :feature:drawer:generateDebugResValues FROM-CACHE
+> Task :feature:home:generateDebugResValues FROM-CACHE
+> Task :core:ui:packageDebugResources
+> Task :feature:home:generateDebugResources FROM-CACHE
+> Task :feature:settings:generateDebugResValues FROM-CACHE
+> Task :feature:drawer:generateDebugResources FROM-CACHE
+> Task :feature:settings:generateDebugResources FROM-CACHE
+> Task :feature:home:packageDebugResources
+> Task :feature:drawer:packageDebugResources
+> Task :feature:widgets:generateDebugResValues FROM-CACHE
+> Task :feature:settings:packageDebugResources
+> Task :core:data:extractDeepLinksDebug
+> Task :core:model:extractDeepLinksDebug FROM-CACHE
+> Task :feature:widgets:generateDebugResources FROM-CACHE
+> Task :feature:widgets:packageDebugResources
+> Task :core:ui:extractDeepLinksDebug FROM-CACHE
+> Task :core:ui:processDebugManifest
+> Task :feature:drawer:extractDeepLinksDebug FROM-CACHE
+> Task :core:model:processDebugManifest
+> Task :feature:home:extractDeepLinksDebug FROM-CACHE
+> Task :feature:drawer:processDebugManifest
+> Task :feature:settings:extractDeepLinksDebug FROM-CACHE
+> Task :feature:settings:processDebugManifest
+> Task :feature:widgets:extractDeepLinksDebug FROM-CACHE
+> Task :core:data:processDebugManifest
+> Task :feature:home:processDebugManifest
+> Task :feature:widgets:processDebugManifest
+> Task :core:ui:compileDebugLibraryResources
+> Task :core:data:compileDebugLibraryResources
+> Task :core:model:compileDebugLibraryResources
+> Task :core:model:parseDebugLocalResources
+> Task :core:data:parseDebugLocalResources
+> Task :core:ui:parseDebugLocalResources
+> Task :core:model:generateDebugRFile
+> Task :core:ui:generateDebugRFile
+> Task :core:data:generateDebugRFile
+> Task :feature:settings:compileDebugLibraryResources FROM-CACHE
+> Task :feature:drawer:compileDebugLibraryResources FROM-CACHE
+> Task :feature:home:compileDebugLibraryResources FROM-CACHE
+> Task :feature:home:parseDebugLocalResources FROM-CACHE
+> Task :feature:drawer:parseDebugLocalResources FROM-CACHE
+> Task :feature:settings:parseDebugLocalResources FROM-CACHE
+> Task :feature:drawer:generateDebugRFile
+> Task :feature:settings:generateDebugRFile
+> Task :core:data:checkKotlinGradlePluginConfigurationErrors
+> Task :core:model:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:widgets:compileDebugLibraryResources FROM-CACHE
+> Task :feature:home:generateDebugRFile
+> Task :feature:widgets:parseDebugLocalResources FROM-CACHE
+> Task :core:data:javaPreCompileDebug
+> Task :core:ui:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:widgets:generateDebugRFile
+> Task :feature:drawer:checkKotlinGradlePluginConfigurationErrors
+> Task :core:ui:javaPreCompileDebug FROM-CACHE
+> Task :feature:home:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:widgets:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:drawer:javaPreCompileDebug FROM-CACHE
+> Task :feature:widgets:javaPreCompileDebug FROM-CACHE
+> Task :feature:settings:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:home:javaPreCompileDebug FROM-CACHE
+> Task :feature:settings:javaPreCompileDebug FROM-CACHE
+> Task :core:ui:mergeDebugShaders
+> Task :core:ui:compileDebugShaders NO-SOURCE
+> Task :core:ui:generateDebugAssets UP-TO-DATE
+> Task :core:data:mergeDebugShaders
+> Task :core:data:compileDebugShaders NO-SOURCE
+> Task :core:data:generateDebugAssets UP-TO-DATE
+> Task :core:ui:packageDebugAssets
+> Task :core:data:packageDebugAssets
+> Task :feature:drawer:mergeDebugShaders
+> Task :feature:drawer:compileDebugShaders NO-SOURCE
+> Task :feature:drawer:generateDebugAssets UP-TO-DATE
+> Task :feature:home:mergeDebugShaders
+> Task :feature:home:compileDebugShaders NO-SOURCE
+> Task :feature:home:generateDebugAssets UP-TO-DATE
+> Task :feature:drawer:packageDebugAssets
+> Task :feature:home:packageDebugAssets
+> Task :feature:settings:mergeDebugShaders
+> Task :feature:settings:compileDebugShaders NO-SOURCE
+> Task :feature:settings:generateDebugAssets UP-TO-DATE
+> Task :feature:widgets:mergeDebugShaders
+> Task :feature:widgets:compileDebugShaders NO-SOURCE
+> Task :feature:widgets:generateDebugAssets UP-TO-DATE
+> Task :feature:settings:packageDebugAssets
+> Task :feature:widgets:packageDebugAssets
+> Task :core:data:mergeDebugJniLibFolders
+> Task :core:data:mergeDebugNativeLibs NO-SOURCE
+> Task :core:ui:mergeDebugJniLibFolders
+> Task :core:ui:mergeDebugNativeLibs NO-SOURCE
+> Task :core:data:copyDebugJniLibsProjectOnly
+> Task :core:ui:copyDebugJniLibsProjectOnly
+> Task :feature:drawer:mergeDebugJniLibFolders
+> Task :feature:drawer:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:home:mergeDebugJniLibFolders
+> Task :feature:home:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:drawer:copyDebugJniLibsProjectOnly
+> Task :feature:home:copyDebugJniLibsProjectOnly
+> Task :feature:settings:mergeDebugJniLibFolders
+> Task :feature:settings:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:settings:copyDebugJniLibsProjectOnly
+> Task :feature:widgets:mergeDebugJniLibFolders
+> Task :feature:widgets:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:widgets:copyDebugJniLibsProjectOnly
+> Task :core:model:javaPreCompileDebug FROM-CACHE
+> Task :core:model:mergeDebugShaders
+> Task :core:model:compileDebugShaders NO-SOURCE
+> Task :core:model:generateDebugAssets UP-TO-DATE
+> Task :core:model:packageDebugAssets
+> Task :core:model:mergeDebugJniLibFolders
+> Task :core:model:mergeDebugNativeLibs NO-SOURCE
+> Task :core:model:copyDebugJniLibsProjectOnly
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugMainManifest
+> Task :app:mergeDebugResources
+> Task :app:processDebugManifest
+> Task :app:javaPreCompileDebug FROM-CACHE
+> Task :app:mergeDebugShaders
+> Task :app:processDebugManifestForPackage
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugStartupProfile
+> Task :app:processDebugResources
+> Task :app:mergeDebugJniLibFolders
+> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+
+> Task :core:model:compileDebugKotlin
+w: Opt-in requirement marker androidx.compose.foundation.ExperimentalFoundationApi is unresolved. Please make sure it's present in the module dependencies
+w: Opt-in requirement marker androidx.compose.material3.ExperimentalMaterial3Api is unresolved. Please make sure it's present in the module dependencies
+w: Opt-in requirement marker androidx.compose.ui.ExperimentalComposeUiApi is unresolved. Please make sure it's present in the module dependencies
+w: Opt-in requirement marker androidx.compose.animation.ExperimentalAnimationApi is unresolved. Please make sure it's present in the module dependencies
+w: Opt-in requirement marker androidx.compose.foundation.layout.ExperimentalLayoutApi is unresolved. Please make sure it's present in the module dependencies
+
+> Task :core:model:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:model:processDebugJavaRes
+> Task :core:model:bundleLibRuntimeToJarDebug
+> Task :core:model:bundleLibCompileToJarDebug
+> Task :core:model:bundleLibRuntimeToDirDebug
+> Task :app:mergeExtDexDebug
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+
+> Task :core:data:compileDebugKotlin
+w: Opt-in requirement marker androidx.compose.foundation.ExperimentalFoundationApi is unresolved. Please make sure it's present in the module dependencies
+w: Opt-in requirement marker androidx.compose.material3.ExperimentalMaterial3Api is unresolved. Please make sure it's present in the module dependencies
+w: Opt-in requirement marker androidx.compose.ui.ExperimentalComposeUiApi is unresolved. Please make sure it's present in the module dependencies
+w: Opt-in requirement marker androidx.compose.animation.ExperimentalAnimationApi is unresolved. Please make sure it's present in the module dependencies
+w: Opt-in requirement marker androidx.compose.foundation.layout.ExperimentalLayoutApi is unresolved. Please make sure it's present in the module dependencies
+
+> Task :core:data:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:data:bundleLibRuntimeToJarDebug
+> Task :core:data:bundleLibCompileToJarDebug
+> Task :core:ui:compileDebugKotlin
+> Task :core:ui:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:data:processDebugJavaRes
+> Task :core:ui:bundleLibCompileToJarDebug
+> Task :core:data:bundleLibRuntimeToDirDebug
+
+> Task :feature:widgets:compileDebugKotlin
+w: file:///home/runner/work/personalizaci-n/personalizaci-n/launcher/feature/widgets/src/main/java/com/angel/launcher/feature/widgets/WidgetView.kt:42:47 'updateAppWidgetSize(Bundle!, Int, Int, Int, Int): Unit' is deprecated. Deprecated in Java
+
+> Task :feature:widgets:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:widgets:bundleLibCompileToJarDebug
+> Task :feature:drawer:compileDebugKotlin
+> Task :feature:drawer:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:drawer:bundleLibCompileToJarDebug
+> Task :feature:drawer:bundleLibRuntimeToJarDebug
+> Task :feature:widgets:bundleLibRuntimeToJarDebug
+> Task :core:ui:bundleLibRuntimeToJarDebug
+> Task :core:ui:processDebugJavaRes
+> Task :feature:drawer:processDebugJavaRes
+> Task :feature:widgets:processDebugJavaRes
+> Task :feature:drawer:bundleLibRuntimeToDirDebug
+> Task :feature:widgets:bundleLibRuntimeToDirDebug
+> Task :core:ui:bundleLibRuntimeToDirDebug
+> Task :feature:settings:compileDebugKotlin
+> Task :feature:settings:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:settings:bundleLibCompileToJarDebug
+> Task :feature:settings:bundleLibRuntimeToJarDebug
+> Task :feature:settings:processDebugJavaRes
+> Task :feature:settings:bundleLibRuntimeToDirDebug
+
+> Task :feature:home:compileDebugKotlin
+w: file:///home/runner/work/personalizaci-n/personalizaci-n/launcher/feature/home/src/main/java/com/angel/launcher/feature/home/HomeGestures.kt:62:17 Elvis operator (?:) always returns the left operand of non-nullable type Phase?
+
+> Task :feature:home:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:home:bundleLibCompileToJarDebug
+> Task :feature:home:bundleLibRuntimeToJarDebug
+> Task :feature:home:processDebugJavaRes
+> Task :feature:home:bundleLibRuntimeToDirDebug
+> Task :app:mergeLibDexDebug
+
+> Task :app:compileDebugKotlin
+w: file:///home/runner/work/personalizaci-n/personalizaci-n/launcher/app/src/main/java/com/angel/launcher/MainActivity.kt:103:15 'onActivityResult(Int, Int, Intent?): Unit' is deprecated. This method has been deprecated in favor of using the Activity Result API
+      which brings increased type safety via an {@link ActivityResultContract} and the prebuilt
+      contracts for common intents available in
+      {@link androidx.activity.result.contract.ActivityResultContracts}, provides hooks for
+      testing, and allow receiving results in separate, testable classes independent from your
+      activity. Use
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      with the appropriate {@link ActivityResultContract} and handling the result in the
+      {@link ActivityResultCallback#onActivityResult(Object) callback}.
+
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:processDebugJavaRes
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+BUILD SUCCESSFUL in 2m 6s
+175 actionable tasks: 142 executed, 33 from cache
