@@ -3,5 +3,4 @@
     <string name="app_name">Aura</string>
     <string name="widget_name">Estado de batería (lista)</string>
     <string name="widget_description">Batería del celular y de tus dispositivos Bluetooth</string>
-    <string name="ai_widget_description">Escribe, ejecuta tu orden y ve la respuesta</string>
 </resources>
