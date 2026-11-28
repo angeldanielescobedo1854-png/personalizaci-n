@@ -56,6 +56,7 @@ abstract class AiWidget(private val provider: AiProvider) : AppWidgetProvider() 
                 when {
                     store.busy -> "Pensando…"
                     store.response.isNotBlank() -> store.response
+                    store.apiKey.isBlank() -> "Sin clave de API: tus mensajes se abren en la app de ${p.title}."
                     else -> "Aquí verás la respuesta"
                 }
             )
@@ -68,9 +69,11 @@ abstract class AiWidget(private val provider: AiProvider) : AppWidgetProvider() 
                 R.id.ai_input, PendingIntent.getActivity(context, code + 1, prompt, flags)
             )
 
-            val order = Intent(context, widgetClass(p)).setAction(ACTION_ORDER)
+            val order = Intent(context, OrderActivity::class.java)
+                .putExtra(EXTRA_PROVIDER, p.name)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
             views.setOnClickPendingIntent(
-                R.id.ai_order, PendingIntent.getBroadcast(context, code + 2, order, flags)
+                R.id.ai_order, PendingIntent.getActivity(context, code + 2, order, flags)
             )
 
             val response = Intent(context, ResponseActivity::class.java)

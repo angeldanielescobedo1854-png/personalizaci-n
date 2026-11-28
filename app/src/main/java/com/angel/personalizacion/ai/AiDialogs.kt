@@ -80,7 +80,7 @@ class PromptActivity : Activity() {
             addView(actionButton("Enviar") {
                 val text = input.text.toString().trim()
                 if (text.isNotEmpty()) {
-                    AiWorker.run(this@PromptActivity, p, text)
+                    AiLauncher.send(this@PromptActivity, p, text)
                     finish()
                 }
             }.apply { setTextColor(p.accent) })
