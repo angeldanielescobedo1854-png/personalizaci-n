@@ -16,8 +16,12 @@ data class BatteryItem(val type: DeviceType, val level: Int, val charging: Boole
 
 object BatterySources {
 
-    fun collect(context: Context): List<BatteryItem> =
-        listOf(phone(context)) + bluetooth(context)
+    fun collect(context: Context): List<BatteryItem> {
+        val watch = WatchLink.current(context)
+        val bt = bluetooth(context)
+            .filter { watch == null || it.type != DeviceType.WATCH }
+        return (listOf(phone(context)) + listOfNotNull(watch) + bt).take(4)
+    }
 
     private fun phone(context: Context): BatteryItem {
         val bm = context.getSystemService(Context.BATTERY_SERVICE) as BatteryManager

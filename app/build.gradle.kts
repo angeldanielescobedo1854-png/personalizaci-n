@@ -11,13 +11,27 @@ android {
         applicationId = "com.angel.personalizacion"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
+    }
+
+    // Misma firma en celular y reloj (necesario para que se comuniquen)
+    signingConfigs {
+        create("shared") {
+            storeFile = rootProject.file("keystore/personalizacion.jks")
+            storePassword = "personalizacion"
+            keyAlias = "personalizacion"
+            keyPassword = "personalizacion"
+        }
     }
 
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("shared")
+        }
         release {
             isMinifyEnabled = false
+            signingConfig = signingConfigs.getByName("shared")
         }
     }
 
@@ -28,4 +42,8 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+}
+
+dependencies {
+    implementation("com.google.android.gms:play-services-wearable:18.2.0")
 }

@@ -16,6 +16,7 @@ class BatteryWidget : AppWidgetProvider() {
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) {
         ids.forEach { updateWidget(context, manager, it) }
         scheduleAlarm(context)
+        WatchLink.request(context)
     }
 
     override fun onAppWidgetOptionsChanged(
@@ -43,10 +44,11 @@ class BatteryWidget : AppWidgetProvider() {
     companion object {
         const val ACTION_REFRESH = "com.angel.personalizacion.REFRESH"
 
-        fun updateAll(context: Context) {
+        fun updateAll(context: Context, askWatch: Boolean = true) {
             val manager = AppWidgetManager.getInstance(context)
             val ids = manager.getAppWidgetIds(ComponentName(context, BatteryWidget::class.java))
             ids.forEach { updateWidget(context, manager, it) }
+            if (askWatch && ids.isNotEmpty()) WatchLink.request(context)
         }
 
         fun updateWidget(context: Context, manager: AppWidgetManager, id: Int) {
