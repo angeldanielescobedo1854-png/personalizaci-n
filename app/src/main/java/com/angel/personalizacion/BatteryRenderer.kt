@@ -30,7 +30,7 @@ object BatteryRenderer {
 
         val pad = minSide * 0.07f
         val gap = pad * 0.5f
-        val slots = if (items.size == 1) 1 else max(items.size, 4)
+        val slots = max(items.size, 1)
         val rowH = (h - 2 * pad - gap * (slots - 1)) / slots
         val totalH = items.size * rowH + (items.size - 1) * gap
         var y = (h - totalH) / 2f
